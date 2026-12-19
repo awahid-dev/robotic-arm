@@ -32,6 +32,10 @@ Approximate part sizes are in millimetres. Assembled, the finger spans roughly 1
 
 Contributions are welcome. Please open an issue or submit a pull request for changes, new parts, or documentation improvements.
 
+## Collaboration
+
+Looking for collaborators, but only one can join for now. If you want to join, please contact the existing collaborators.
+
 ## Credits
 
 - Finger model: Arunab Pathak
